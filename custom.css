@@ -1,0 +1,67 @@
+/* ===== Louie's Media Server - Jellyfin custom CSS =====
+   Background = the splash screen image you upload in Jellyfin (no hosting needed).
+   Logo is served from this repo via jsDelivr (repo must be public). */
+
+/* ---------- Login screen background ---------- */
+#loginPage {
+  background: url('/Branding/Splashscreen') center center / cover no-repeat fixed !important;
+}
+
+/* Hide the default "Please sign in" heading */
+#loginPage h1 {
+  display: none;
+}
+
+/* Logo above the sign-in box */
+#loginPage .padded-left.padded-right.padded-bottom-page::before {
+  content: "";
+  display: block;
+  width: 260px;
+  height: 260px;
+  margin: 2em auto 1em;
+  background: url('https://cdn.jsdelivr.net/gh/LouieFennell/jellyfin@main/logo.png') center / contain no-repeat;
+}
+
+/* Frosted glass box behind the sign-in form so it stays readable */
+#loginPage .manualLoginForm,
+#loginPage .visualLoginForm {
+  background: rgba(10, 10, 35, 0.65);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(160, 90, 255, 0.4);
+  border-radius: 16px;
+  padding: 1.5em;
+  max-width: 24em;
+  margin: 0 auto;
+}
+
+/* Purple-to-cyan sign-in button to match the logo */
+#loginPage .raised.button-submit {
+  background: linear-gradient(90deg, #a020f0, #00c8ff) !important;
+  color: #fff !important;
+  border-radius: 10px;
+}
+
+/* ---------- Side menu background ---------- */
+.mainDrawer {
+  background:
+    linear-gradient(rgba(10, 10, 35, 0.78), rgba(10, 10, 35, 0.78)),
+    url('/Branding/Splashscreen') left center / cover no-repeat !important;
+}
+
+.mainDrawer-scrollContainer {
+  background: transparent !important;
+}
+
+/* Purple glow on the selected menu item */
+.mainDrawer .navMenuOption-selected {
+  background: rgba(160, 32, 240, 0.35) !important;
+  border-radius: 8px;
+}
+
+/* ---------- Your logo in the top bar instead of the Jellyfin one ---------- */
+.pageTitleWithDefaultLogo {
+  background-image: url('https://cdn.jsdelivr.net/gh/LouieFennell/jellyfin@main/logo.png') !important;
+  background-size: contain !important;
+  background-position: left center !important;
+  width: 3.5em !important;
+}
