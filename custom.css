@@ -19,7 +19,7 @@
   width: 260px;
   height: 260px;
   margin: 2em auto 1em;
-  background: url('https://cdn.jsdelivr.net/gh/LouieFennell/jellyfin@main/logo.png') center / contain no-repeat;
+  background: url('https://cdn.jsdelivr.net/gh/LouieFennell/Jellyfin@main/logo.png') center / contain no-repeat;
 }
 
 /* Frosted glass box behind the sign-in form so it stays readable */
@@ -60,7 +60,7 @@
 
 /* ---------- Your logo in the top bar instead of the Jellyfin one ---------- */
 .pageTitleWithDefaultLogo {
-  background-image: url('https://cdn.jsdelivr.net/gh/LouieFennell/jellyfin@main/logo.png') !important;
+  background-image: url('https://cdn.jsdelivr.net/gh/LouieFennell/Jellyfin@main/logo.png') !important;
   background-size: contain !important;
   background-position: left center !important;
   width: 3.5em !important;
