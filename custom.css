@@ -65,3 +65,101 @@
   background-position: left center !important;
   width: 3.5em !important;
 }
+
+/* =========================================================
+   Duck theme: purple + cyan accents everywhere
+   (all of this runs in the viewer's browser, so it costs the
+   server no RAM)
+   ========================================================= */
+:root {
+  --duck-purple: #a020f0;
+  --duck-cyan: #00c8ff;
+  --duck-yellow: #ffd21f;
+  --duck-navy: #0d0b24;
+  --duck-gradient: linear-gradient(90deg, #a020f0, #00c8ff);
+}
+
+/* Dark navy base instead of plain black */
+body,
+.backgroundContainer,
+.dialog,
+.formDialogHeader,
+.formDialogFooter {
+  background-color: var(--duck-navy) !important;
+}
+
+/* Top bar: dark glass with a neon line underneath */
+.skinHeader-withBackground {
+  background: rgba(13, 11, 36, 0.85) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 2px solid transparent;
+  border-image: var(--duck-gradient) 1;
+}
+
+/* Play, save and other main buttons */
+.button-submit:not(.emby-button-transparent),
+.btnPlay.detailButton,
+.raised.emby-button.button-submit {
+  background: var(--duck-gradient) !important;
+  color: #fff !important;
+  border-radius: 10px;
+}
+
+/* Selected tabs (Movies / Suggestions / Genres etc.) */
+.emby-tab-button-active,
+.emby-tab-button.emby-tab-button-active {
+  color: var(--duck-cyan) !important;
+  border-bottom: 2px solid var(--duck-purple);
+}
+
+/* Watch progress bars and the player seek bar */
+.itemProgressBarForeground,
+.mdl-slider-background-lower {
+  background: var(--duck-gradient) !important;
+}
+
+/* Watched ticks and unwatched-episode counters: duck yellow */
+.playedIndicator,
+.countIndicator {
+  background: var(--duck-yellow) !important;
+  color: #1a1a1a !important;
+}
+
+/* Tick boxes and focused inputs */
+.emby-checkbox:checked + span + .checkboxOutline {
+  background-color: var(--duck-purple) !important;
+  border-color: var(--duck-purple) !important;
+}
+.emby-input:focus,
+.emby-select-withcolor:focus,
+.emby-textarea:focus {
+  border-color: var(--duck-cyan) !important;
+}
+
+/* Neon glow when you hover over a poster */
+.card:hover .cardScalable,
+.card:focus .cardScalable {
+  box-shadow: 0 0 0 2px var(--duck-purple), 0 0 18px rgba(0, 200, 255, 0.55);
+  border-radius: 8px;
+  transition: box-shadow 0.2s ease;
+}
+
+/* Rounded posters */
+.cardImageContainer,
+.cardScalable {
+  border-radius: 8px;
+}
+
+/* Section headings with a small neon underline */
+.sectionTitle {
+  border-left: 4px solid var(--duck-purple);
+  padding-left: 0.5em;
+}
+
+/* Purple scrollbars */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--duck-navy); }
+::-webkit-scrollbar-thumb { background: var(--duck-gradient); border-radius: 10px; }
+
+/* Text highlight colour */
+::selection { background: var(--duck-purple); color: #fff; }
