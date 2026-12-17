@@ -5,3 +5,4 @@
 - `custom.css` - paste into Dashboard > Branding > Custom CSS (login, menu, logo, full duck colour theme, full-page background, and Google TV app sizing)
 - `prompts.md` - ChatGPT prompts for library covers, profile pictures and collection posters
 - `tv-wallpapers/` - backgrounds for the Projectivy home screen on the Google TV (Pictures/Wallpapers on the TV)
+- `TV-SETUP.md` - notes on everything set up on the Google TV (apps, settings, adb commands, backup and undo)
