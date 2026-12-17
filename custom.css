@@ -163,3 +163,89 @@ body,
 
 /* Text highlight colour */
 ::selection { background: var(--duck-purple); color: #fff; }
+
+/* ---------- Swap the Jellyfin logo for the duck logo everywhere ----------
+   (newer Jellyfin top bar and loading/login banners use <img> tags) */
+img[src*="icon-transparent"],
+img[src*="banner-light"],
+img[src*="banner-dark"],
+.adminDrawerLogo img {
+  content: url('https://cdn.jsdelivr.net/gh/LouieFennell/Jellyfin@main/logo.png') !important;
+  object-fit: contain;
+}
+.MuiButton-startIcon:has(img[src*="icon-transparent"]) {
+  width: auto !important;
+  height: auto !important;
+}
+.MuiButton-startIcon > img[src*="icon-transparent"] {
+  height: 40px !important;
+  width: 40px !important;
+  min-width: 40px !important;
+  flex-shrink: 0;
+  max-height: none !important;
+}
+
+/* ---------- Still image as the background on every page ----------
+   (dimmed so text stays readable; film/show backdrops still take over) */
+body,
+.backgroundContainer:not(.withBackdrop) {
+  background:
+    linear-gradient(rgba(13, 11, 36, 0.6), rgba(13, 11, 36, 0.6)),
+    url('/Branding/Splashscreen') center center / cover no-repeat fixed !important;
+}
+
+
+/* ---------- Google TV app only (TV-shaped 960x540 screen) ----------
+   Smaller text, bigger logo, slimmer top bar. Phones/tablets/browsers unchanged */
+@media (min-width: 940px) and (max-width: 1000px) and (min-height: 500px) and (max-height: 600px) {
+  html.layout-mobile, html.layout-tv {
+    font-size: 72% !important;
+  }
+  /* slimmer top bar and tabs */
+  .skinHeader .headerTop,
+  .skinHeader .MuiToolbar-root {
+    min-height: 0 !important;
+    padding-top: 2px !important;
+    padding-bottom: 2px !important;
+  }
+  .skinHeader .headerButton,
+  .skinHeader .MuiIconButton-root {
+    padding: 4px !important;
+  }
+  .headerTabs, .skinHeader .emby-tabs, .skinHeader .MuiTabs-root {
+    min-height: 0 !important;
+  }
+  .emby-tab-button, .skinHeader .MuiTab-root {
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+    min-height: 0 !important;
+  }
+  /* bigger server logo, whichever header style is used */
+  .pageTitleWithDefaultLogo,
+  .skinHeader .headerLeft .pageTitle.pageTitleWithLogo {
+    width: 52px !important;
+    min-width: 52px !important;
+    height: 52px !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+  }
+  .skinHeader img[src*="icon-transparent"],
+  .skinHeader img[src*="banner"] {
+    height: 52px !important;
+    width: 52px !important;
+    min-width: 52px !important;
+    max-height: none !important;
+  }
+}
+
+/* ---------- Bigger server logo in the top bar ---------- */
+.pageTitleWithDefaultLogo {
+  width: 64px !important;
+  height: 64px !important;
+  min-width: 64px !important;
+}
+.MuiButton-startIcon > img[src*="icon-transparent"] {
+  height: 56px !important;
+  width: 56px !important;
+  min-width: 56px !important;
+}
