@@ -6,3 +6,4 @@
 - `prompts.md` - ChatGPT prompts for library covers, profile pictures and collection posters
 - `tv-wallpapers/` - backgrounds for the Projectivy home screen on the Google TV (Pictures/Wallpapers on the TV)
 - `TV-SETUP.md` - notes on everything set up on the Google TV (apps, settings, adb commands, backup and undo)
+- `PLAYBACK-ISSUE.md` - the "MediaCodecVideoRenderer error" playback problem: what was found, what was changed, and where to start if it comes back (on hold)
