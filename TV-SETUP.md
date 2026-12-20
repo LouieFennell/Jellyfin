@@ -50,7 +50,7 @@ The original Jellyfin TV app (`org.jellyfin.androidtv`) is still installed. It's
 - **Battery optimisation** turned off for `org.jellyfin.mobile` (`dumpsys deviceidle whitelist +org.jellyfin.mobile`), so playback doesn't stop when the screen is off.
 - Projectivy given picture access (`READ_EXTERNAL_STORAGE`).
 - Wallpaper copied to the TV: `/sdcard/Pictures/Wallpapers/duck-cinema.png`.
-- More wallpapers live in `tv-wallpapers/` in this repo (9 as of 19 Dec 2026: bowling, blocky castle, road trip, zombies, underwater added). Push them to `/sdcard/Pictures/Wallpapers/` with adb from the media server.
+- More wallpapers live in `tv-wallpapers/` in this repo (9 as of 19 Dec 2026: bowling, blocky castle, road trip, zombies, underwater added). Projectivy only rotates pictures in its own folder, `/sdcard/Android/data/com.spocky.projengmenu/files/wallpapers/` (its folder picker doesn't work on this TV), so adb push new ones there from the media server. Copies are also kept in `/sdcard/Pictures/Wallpapers/`.
 
 ## Projectivy home screen layout
 
