@@ -23,3 +23,15 @@ Ideas: red headphones + baseball cap, green headphones + wizard hat, pink headph
 ## Collection posters (2:3, 1000x1500)
 
 > Using the attached logo as the style reference, create a 2:3 movie-poster style image (1000x1500) for a collection called "[NAME]". The duck mascot [SCENE]. Leave the top third dark for the title. No text.
+
+## Personal duck profile pictures (Louie and Georgia)
+
+Attach one of the `tv-wallpapers/` pictures (e.g. `duck-road-trip.png`) so it matches the wallpaper duck, not the headphones logo.
+
+**Louie:**
+
+> Using the attached image as the exact character and style reference, create a square 1024x1024 profile picture of the same yellow cartoon duck: head and shoulders, centred, big open-mouthed grin, black square sunglasses with purple-blue reflective lenses, giving a thumbs up. No headphones. Bold cartoon style, thick dark outlines, cyan rim glow. Plain deep navy-to-purple gradient background with a soft neon glow behind the duck. No text, no logos, no watermarks. Keep the head well inside the centre so it still works when cropped to a circle.
+
+**Georgia:** same style and framing, her own duck:
+
+> Using the attached image as the exact art style reference, create a square 1024x1024 profile picture of a new cartoon duck who is the first duck's partner. Same bold cartoon style, thick dark outlines and neon glow, but she is a softer cream-white duck with rosy cheeks, long eyelashes and a warm, friendly smile, wearing round tortoiseshell glasses and a cosy striped knitted scarf in deep red and gold, holding a steaming mug. No headphones, no sunglasses. Background: deep navy-to-pink gradient with a soft magenta glow. No text, no logos, no watermarks. Head and shoulders, centred, so it still works when cropped to a circle.
